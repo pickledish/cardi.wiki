@@ -16,7 +16,7 @@ These keys will be used to communicate with the AWS DynamoDB API, in order to cr
 
 ## Step by Step
 
-1. Go to [`console.aws.amazon.com`](console.aws.amazon.com), Amazon's cloud computing hub, and log in
+1. Go to [`aws.amazon.com/console`](https://aws.amazon.com/console/), Amazon's cloud computing hub, and log in
 
 2. Type `IAM` (short for "Idenity and Access Management") into the "Find Services" box, and hit enter
 
